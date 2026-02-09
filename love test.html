@@ -1,0 +1,106 @@
+<html>
+      <head>
+	  <title>LOVE CALCULATOR</title>
+	  <script>
+	  function result()
+	  {
+	   document.getElementById("right").style.display = "block";
+	   var x =(Math.ceil(Math.random()*100));
+	   document.getElementById("show").innerHTML = x;
+	  }
+	  </script>
+	  <style type="text/css">
+	  *
+	  {
+	   margin:0px;
+	   padding:0px;
+	  }
+	  body
+	  {
+	   background-image:url('images/hearta.jpg');
+	   background-size:cover;
+       background-repeat:no repeat;
+       background-position:center;
+	  }
+	  #right
+	  {
+	   width:30%;
+	   height:50%;
+	   position:absolute;
+	   background-image:url('images/heart.png');
+	   background-size:450px;
+	   background-repeat:no repeat;
+       background-position:center;
+	   margin-left:550px;
+	   margin-top:50px;
+	   display:none;
+	  }
+	  .container
+	  {
+	   width:60%;
+	   height:200px;
+	   position:absolute;
+	   margin-left:450px;
+	   margin-top:450px;
+	   font-size:25px;
+	   color:white;
+	   text-decoration:underline;
+	  }
+	  .name
+	  {
+	   margin:20px;
+	  }
+	  #inputarea
+	  {
+	   width:40%;
+	  }
+	  #NameOne
+	  {
+	   width:25%;
+	   background-color:silver;
+	   color:black;
+	   margin:20px;
+	   font-size:20px;
+	  }
+	  #NameTwo
+	  {
+	   width:25%;
+	   background-color:silver;
+	   color:black;
+	   margin:20px;
+	   font-size:20px;
+	  }
+	  #three
+	  {
+	   background-color:red;
+	   width:50%;
+	   margin:20px;
+	   border:5px solid black;
+	   font-size:20px;
+	  }
+	  #show
+	  {
+	   font-size:70px;
+	   text-align:center;
+	   margin-top:120px;
+	  }
+	  </style>
+	  </head>
+	  <body>
+	  <div id="right">
+	  <h1 id="show"></h1>
+	  </div>
+	  <div class="Container">
+	  <h1 class="name">Love Calculator</h1>
+	  <div class="inputarea">
+	  <form>
+	  <input type="text" placeholder="Your Name" id="NameOne" required />
+	  <input type="text" placeholder="Your Lover Name" id="NameTwo" required />
+	  </div>
+	  <div id="test">
+	  <input type="submit" value="Show love percentage" id="three" onclick="result();" />
+	  </form>
+	  </div>
+	  </div>
+	  </body>
+</html>
